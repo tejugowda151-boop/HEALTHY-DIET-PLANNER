@@ -39,4 +39,4 @@ medical or nutritional advice.
 
 ## App Preview
 
-![Healthy Diet Planner running](Screenshot%202026-12-24%20195642.png)
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-24 at 8 09 18 PM" src="https://github.com/user-attachments/assets/474b637a-433b-454a-9e30-95281cb7dc27" />
